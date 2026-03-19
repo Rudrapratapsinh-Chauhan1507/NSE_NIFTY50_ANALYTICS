@@ -1,0 +1,17 @@
+# Logging setup
+import logging
+import os
+
+def setup_logger():
+    os.makedirs("log", exist_ok=True)
+
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s",
+        handlers=[
+            logging.StreamHandler(),
+            logging.FileHandler("log/bhavcopy.log", encoding="utf-8"),
+        ],
+    )
+
+    return logging.getLogger(__name__)

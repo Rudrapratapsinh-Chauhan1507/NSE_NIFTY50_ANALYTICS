@@ -1,0 +1,30 @@
+2026-03-19 09:15:06,912 INFO Starting pipeline...
+2026-03-19 09:15:10,882 INFO Session warmed up
+2026-03-19 09:32:36,946 INFO Starting pipeline (Incremental Mode)...
+2026-03-19 09:32:38,148 INFO Session warmed up
+2026-03-19 09:32:39,655 INFO Total dates        : 262
+2026-03-19 09:32:39,655 INFO Already processed  : 0
+2026-03-19 09:32:39,655 INFO Remaining to fetch : 262
+2026-03-19 09:41:26,145 INFO ✅ Saved: data/output/nifty50_1year_dataset.csv
+2026-03-19 09:41:26,146 INFO Total rows: 248 (Added: 248)
+2026-03-19 09:46:17,449 INFO Starting pipeline (Incremental Mode)...
+2026-03-19 09:46:19,422 INFO Session warmed up
+2026-03-19 09:46:20,975 INFO Loaded existing data: 248 rows
+2026-03-19 09:46:20,976 INFO Total dates        : 262
+2026-03-19 09:46:20,976 INFO Already processed  : 248
+2026-03-19 09:46:20,977 INFO Remaining to fetch : 14
+2026-03-19 09:46:24,494 WARNING No new rows fetched.
+2026-03-19 09:46:44,726 INFO Starting pipeline (Incremental Mode)...
+2026-03-19 09:46:46,369 INFO Session warmed up
+2026-03-19 09:46:47,870 INFO Total dates        : 262
+2026-03-19 09:46:47,870 INFO Already processed  : 0
+2026-03-19 09:46:47,871 INFO Remaining to fetch : 262
+2026-03-19 09:55:14,028 INFO ✅ Saved: data/output/nifty50_1year_dataset.csv
+2026-03-19 09:55:14,028 INFO Total rows: 248 (Added: 248)
+2026-03-19 10:02:57,606 INFO Starting pipeline (Incremental Mode)...
+2026-03-19 10:02:59,159 INFO Session warmed up
+2026-03-19 10:03:00,670 INFO Total dates        : 262
+2026-03-19 10:03:00,671 INFO Already processed  : 0
+2026-03-19 10:03:00,671 INFO Remaining to fetch : 262
+2026-03-19 10:11:14,450 INFO ✅ Saved: data/output/nifty50_1year_dataset.csv
+2026-03-19 10:11:14,451 INFO Total rows: 248 (Added: 248)
