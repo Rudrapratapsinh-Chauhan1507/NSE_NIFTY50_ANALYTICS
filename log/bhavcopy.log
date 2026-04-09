@@ -28,3 +28,10 @@
 2026-03-19 10:03:00,671 INFO Remaining to fetch : 262
 2026-03-19 10:11:14,450 INFO ✅ Saved: data/output/nifty50_1year_dataset.csv
 2026-03-19 10:11:14,451 INFO Total rows: 248 (Added: 248)
+2026-04-09 09:30:50,538 INFO Starting pipeline (Incremental Mode)...
+2026-04-09 09:30:52,315 INFO Session warmed up
+2026-04-09 09:30:53,834 INFO Total dates        : 262
+2026-04-09 09:30:53,836 INFO Already processed  : 0
+2026-04-09 09:30:53,836 INFO Remaining to fetch : 262
+2026-04-09 09:40:08,542 INFO ✅ Saved: data/output/nifty50_1year_dataset.csv
+2026-04-09 09:40:08,544 INFO Total rows: 246 (Added: 246)
